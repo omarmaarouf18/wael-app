@@ -306,7 +306,7 @@ services:
       start_period: 15s
 
   mongo:
-    image: mongo:7@sha256:1f995ad6fdb93244a1addab1b58f934a0bc2f5643c38e02f5e9d7f0c7d227a7b  # mongod 7.0.43 (prod 2026-10-02)
+    image: mongo:7@sha256:41e8195b2791692695e1dc9bd21cd51d0a3af05fff8ace9304a5c1acf94f1ae1  # mongod 7.0.43 (prod 2026-10-02)
     restart: unless-stopped
     logging: *logging
     # No published port: reachable only inside wael-net.
